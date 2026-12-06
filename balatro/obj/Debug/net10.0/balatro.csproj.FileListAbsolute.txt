@@ -1,0 +1,16 @@
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.exe
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.deps.json
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.runtimeconfig.json
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.runtimeconfig.dev.json
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.dll
+C:\Users\ama\source\repos\balatro\balatro\bin\Debug\net10.0\balatro.pdb
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.AssemblyInfoInputs.cache
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.AssemblyInfo.cs
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.csproj.CoreCompileInputs.cache
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.dll
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\refint\balatro.dll
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.pdb
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.genruntimeconfig.cache
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\ref\balatro.dll
+C:\Users\ama\source\repos\balatro\balatro\obj\Debug\net10.0\balatro.csproj.Up2Date
