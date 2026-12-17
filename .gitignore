@@ -22,7 +22,9 @@ x86/
 [Aa][Rr][Mm]64/
 bld/
 [Bb]in/
+balatro/Bin
 [Oo]bj/
+balatro/Obj
 [Ll]og/
 [Ll]ogs/
 # Visual Studio 2015/2017 cache/options directory
